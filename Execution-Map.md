@@ -1,9 +1,9 @@
-<!-- Generated from docs/research/alpine-studio-adversarial-review.md at 82433393778f211c5f4465bab6d6a68499dd7dcb. Do not edit the Wiki directly. -->
+<!-- Generated from docs/research/alpine-studio-adversarial-review.md at e356228a88fbe358bc88bec02d0b2de48105428d. Do not edit the Wiki directly. -->
 
 # Alpine Studio execution map
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `82433393778f211c5f4465bab6d6a68499dd7dcb`. The repository mdBook is canonical.
+> `e356228a88fbe358bc88bec02d0b2de48105428d`. The repository mdBook is canonical.
 
 Current status at the source revision:
 
@@ -26,7 +26,7 @@ gate. M6 is not on the macOS critical path. Milestone and Project item totals
 must not be interpreted as readiness percentages; the canonical daily-driver
 document defines leaf-only progress and exact exit evidence.
 
-Canonical sources: [daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/82433393778f211c5f4465bab6d6a68499dd7dcb/docs/use-cases/alpine-studio-highfidelity.md) and [adversarial review](https://github.com/dbuddha/alpine-gpui/blob/82433393778f211c5f4465bab6d6a68499dd7dcb/docs/research/alpine-studio-adversarial-review.md)
+Canonical sources: [daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/e356228a88fbe358bc88bec02d0b2de48105428d/docs/use-cases/alpine-studio-highfidelity.md) and [adversarial review](https://github.com/dbuddha/alpine-gpui/blob/e356228a88fbe358bc88bec02d0b2de48105428d/docs/research/alpine-studio-adversarial-review.md)
 
 ---
 Canonical path: `docs/research/alpine-studio-adversarial-review.md`  

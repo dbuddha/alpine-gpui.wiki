@@ -1,17 +1,18 @@
-<!-- Generated from docs/SUMMARY.md at 82433393778f211c5f4465bab6d6a68499dd7dcb. Do not edit the Wiki directly. -->
+<!-- Generated from docs/SUMMARY.md at e356228a88fbe358bc88bec02d0b2de48105428d. Do not edit the Wiki directly. -->
 
 **Alpine documentation**
 
 - [Home](Home)
 - [Execution map](Execution-Map)
 - [Research index](Research-Index)
+- [Implementation lineage](Research-Lineage)
 - [Zed and GPUI](Zed)
 - [Sublime Text](Sublime-Text)
 - [WGPU](WGPU)
 - [Comparator qualification](Comparator-Qualification)
 - [Documentation policy](Documentation-Policy)
 
-Synchronized from `82433393778f211c5f4465bab6d6a68499dd7dcb`.
+Synchronized from `e356228a88fbe358bc88bec02d0b2de48105428d`.
 
 ---
 Canonical path: `docs/SUMMARY.md`  
