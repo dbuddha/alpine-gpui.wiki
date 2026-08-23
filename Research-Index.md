@@ -1,9 +1,9 @@
-<!-- Generated from docs/research/index.md at d8143cbc896759a5c5bdd8666250c81a2e409e28. Do not edit the Wiki directly. -->
+<!-- Generated from docs/research/index.md at 4292ce9cc4b63edf23988d3e988ebe40d6d910c9. Do not edit the Wiki directly. -->
 
 # Research retrieval index
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `d8143cbc896759a5c5bdd8666250c81a2e409e28`. The repository mdBook is canonical.
+> `4292ce9cc4b63edf23988d3e988ebe40d6d910c9`. The repository mdBook is canonical.
 
 The retained research chain separates primary evidence, Alpine inference,
 implementation decisions, and qualification claims.
@@ -17,7 +17,7 @@ implementation decisions, and qualification claims.
 - [Comparator qualification](Comparator-Qualification): fair workloads,
   environment identity, statistics, and invalidation rules.
 
-Canonical source: [research catalog](https://github.com/dbuddha/alpine-gpui/blob/d8143cbc896759a5c5bdd8666250c81a2e409e28/docs/research/index.md)
+Canonical source: [research catalog](https://github.com/dbuddha/alpine-gpui/blob/4292ce9cc4b63edf23988d3e988ebe40d6d910c9/docs/research/index.md)
 
 ---
 Canonical path: `docs/research/index.md`  
