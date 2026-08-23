@@ -1,9 +1,9 @@
-<!-- Generated from docs/wiki/README.md at e356228a88fbe358bc88bec02d0b2de48105428d. Do not edit the Wiki directly. -->
+<!-- Generated from docs/wiki/README.md at db42d9f77c77f836968adb143b2cb6fc91af4d77. Do not edit the Wiki directly. -->
 
 # Documentation authority and Wiki policy
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `e356228a88fbe358bc88bec02d0b2de48105428d`. The repository mdBook is canonical.
+> `db42d9f77c77f836968adb143b2cb6fc91af4d77`. The repository mdBook is canonical.
 
 Requirements, AEPs, research, decisions, evidence, and qualification records
 live in the repository and render through mdBook. The GitHub Wiki is a curated,
@@ -14,7 +14,7 @@ They may not contain unique claims or evidence. Publication accepts only the
 approved manifest, only from clean exact `origin/main`, and never broadens a
 dependency or architecture decision.
 
-Canonical source: [Wiki mirror policy](https://github.com/dbuddha/alpine-gpui/blob/e356228a88fbe358bc88bec02d0b2de48105428d/docs/wiki/README.md)
+Canonical source: [Wiki mirror policy](https://github.com/dbuddha/alpine-gpui/blob/db42d9f77c77f836968adb143b2cb6fc91af4d77/docs/wiki/README.md)
 
 ---
 Canonical path: `docs/wiki/README.md`  

@@ -1,9 +1,9 @@
-<!-- Generated from docs/quality/comparator-protocol.md at e356228a88fbe358bc88bec02d0b2de48105428d. Do not edit the Wiki directly. -->
+<!-- Generated from docs/quality/comparator-protocol.md at db42d9f77c77f836968adb143b2cb6fc91af4d77. Do not edit the Wiki directly. -->
 
 # Comparator and qualification protocol
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `e356228a88fbe358bc88bec02d0b2de48105428d`. The repository mdBook is canonical.
+> `db42d9f77c77f836968adb143b2cb6fc91af4d77`. The repository mdBook is canonical.
 
 Alpine reports renderer-only, adaptation-only, framework, normalized-product,
 and stock-product measurements separately. Every claim pins code, workload,
@@ -15,7 +15,7 @@ order, cold and warm separation, percentiles, effect sizes, confidence
 intervals, and explicit invalidation reasons are retained. No universal
 framework claim is inferred from editor-only evidence.
 
-Canonical source: [comparator protocol](https://github.com/dbuddha/alpine-gpui/blob/e356228a88fbe358bc88bec02d0b2de48105428d/docs/quality/comparator-protocol.md)
+Canonical source: [comparator protocol](https://github.com/dbuddha/alpine-gpui/blob/db42d9f77c77f836968adb143b2cb6fc91af4d77/docs/quality/comparator-protocol.md)
 
 ---
 Canonical path: `docs/quality/comparator-protocol.md`  
