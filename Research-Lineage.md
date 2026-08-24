@@ -1,9 +1,9 @@
-<!-- Generated from docs/research/alpine-lineage/index.md at 4292ce9cc4b63edf23988d3e988ebe40d6d910c9. Do not edit the Wiki directly. -->
+<!-- Generated from docs/research/alpine-lineage/index.md at 9345c790e239d031d5afdcacf02d06fcc1157cf6. Do not edit the Wiki directly. -->
 
 # Implementation lineage and evidence
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `4292ce9cc4b63edf23988d3e988ebe40d6d910c9`. The repository mdBook is canonical.
+> `9345c790e239d031d5afdcacf02d06fcc1157cf6`. The repository mdBook is canonical.
 
 Alpine is an independent narrow implementation informed by selected GPUI and
 Zed patterns. It does not ship GPUI, WGPU, or Zed application code.
@@ -20,14 +20,15 @@ The canonical lineage package records:
 
 Current claim boundary: deterministic bounded-resource and avoided-work
 invariants exist, but comparative GPUI, Zed, and Sublime dominance is not yet
-qualified. Visible release typing latency and realistic code-viewport traces
-remain critical blockers.
+qualified. Visible release typing latency remains a critical blocker. The
+realistic prepared-scene ladder has composed E3 semantic admission; atlas
+recovery, timing, memory, and E4 comparison remain open.
 
 - [Research index](Research-Index)
 - [Execution map](Execution-Map)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [implementation lineage package](https://github.com/dbuddha/alpine-gpui/blob/4292ce9cc4b63edf23988d3e988ebe40d6d910c9/docs/research/alpine-lineage/index.md)
+Canonical source: [implementation lineage package](https://github.com/dbuddha/alpine-gpui/blob/9345c790e239d031d5afdcacf02d06fcc1157cf6/docs/research/alpine-lineage/index.md)
 
 ---
 Canonical path: `docs/research/alpine-lineage/index.md`  
