@@ -1,13 +1,17 @@
-<!-- Generated from docs/case-studies/wgpu.md at 250ce398263c1683b0f066bce4e971b61439c2ae. Do not edit the Wiki directly. -->
+<!-- Generated from docs/case-studies/wgpu.md at e1788d7085e79afe92cf246e068d07763c77a16f. Do not edit the Wiki directly. -->
 
 # WGPU role and boundary
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `250ce398263c1683b0f066bce4e971b61439c2ae`. The repository mdBook is canonical.
+> `e1788d7085e79afe92cf246e068d07763c77a16f`. The repository mdBook is canonical.
 
 The prior four-bullet summary has been replaced by a revision-pinned research
 package. The reviewed source identity is
-`8ee190c6f151c731a4f8cfd9a102d6ee5903460a`, with `v30.0.0` as release context.
+`8ee190c6f151c731a4f8cfd9a102d6ee5903460a`, with `v30.0.0` as its accepted
+release context. Current stable `v30.0.1` at
+`40f4a34ebaf56f9a046231f54125ad046239d3f3` is tracked separately: its release
+branch diverges from the upstream-main radar baseline, and its sole
+release-only Metal patch adds no new Alpine-relevant performance mechanism.
 
 WGPU is factored into Alpine as:
 
@@ -28,7 +32,7 @@ dependency review, semantic parity, lifecycle evidence, and measured startup,
 latency, binary-size, memory, and adaptation overhead. Research inclusion alone
 does not authorize architecture or dependency changes.
 
-Canonical sources: [WGPU case study](https://github.com/dbuddha/alpine-gpui/blob/250ce398263c1683b0f066bce4e971b61439c2ae/docs/case-studies/wgpu.md) and [deep research package](https://github.com/dbuddha/alpine-gpui/blob/250ce398263c1683b0f066bce4e971b61439c2ae/docs/research/wgpu/index.md)
+Canonical sources: [WGPU case study](https://github.com/dbuddha/alpine-gpui/blob/e1788d7085e79afe92cf246e068d07763c77a16f/docs/case-studies/wgpu.md) and [deep research package](https://github.com/dbuddha/alpine-gpui/blob/e1788d7085e79afe92cf246e068d07763c77a16f/docs/research/wgpu/index.md)
 
 ---
 Canonical path: `docs/case-studies/wgpu.md`  
