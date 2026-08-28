@@ -1,9 +1,9 @@
-<!-- Generated from docs/quality/comparator-protocol.md at 022b77e5233a5b180a8e1711dceb6f87914e8f0b. Do not edit the Wiki directly. -->
+<!-- Generated from docs/quality/comparator-protocol.md at 250ce398263c1683b0f066bce4e971b61439c2ae. Do not edit the Wiki directly. -->
 
 # Comparator and qualification protocol
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `022b77e5233a5b180a8e1711dceb6f87914e8f0b`. The repository mdBook is canonical.
+> `250ce398263c1683b0f066bce4e971b61439c2ae`. The repository mdBook is canonical.
 
 Alpine reports renderer-only, adaptation-only, framework, normalized-product,
 and stock-product measurements separately. Every claim pins code, workload,
@@ -15,8 +15,15 @@ order, cold and warm separation, percentiles, effect sizes, confidence
 intervals, and explicit invalidation reasons are retained. No universal
 framework claim is inferred from editor-only evidence.
 
-Canonical source: [comparator protocol](https://github.com/dbuddha/alpine-gpui/blob/022b77e5233a5b180a8e1711dceb6f87914e8f0b/docs/quality/comparator-protocol.md)
+Local Studio sessions first enter the revision-bound dogfood capture protocol.
+Its sealed stage, resource, process-memory, accessibility, lifecycle, and
+shutdown records make no performance claim. Synthetic fixtures prove only the
+schema; automatic Studio emission and physical baselines remain tracked work.
+
+[Canonical Studio dogfood capture protocol](https://github.com/dbuddha/alpine-gpui/blob/250ce398263c1683b0f066bce4e971b61439c2ae/docs/quality/studio-dogfood-capture.md)
+
+Canonical source: [comparator protocol](https://github.com/dbuddha/alpine-gpui/blob/250ce398263c1683b0f066bce4e971b61439c2ae/docs/quality/comparator-protocol.md)
 
 ---
 Canonical path: `docs/quality/comparator-protocol.md`  
-Tracking: [116](https://github.com/dbuddha/alpine-gpui/issues/116), [175](https://github.com/dbuddha/alpine-gpui/issues/175)
+Tracking: [116](https://github.com/dbuddha/alpine-gpui/issues/116), [175](https://github.com/dbuddha/alpine-gpui/issues/175), [238](https://github.com/dbuddha/alpine-gpui/issues/238)
