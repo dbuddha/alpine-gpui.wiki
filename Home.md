@@ -1,9 +1,9 @@
-<!-- Generated from docs/use-cases/alpine-studio-highfidelity.md at c1ab41bb6d1672e57ad32b8831d423c244187604. Do not edit the Wiki directly. -->
+<!-- Generated from docs/use-cases/alpine-studio-highfidelity.md at e3aa3c1afcf436b2a68e59431099ee010214c078. Do not edit the Wiki directly. -->
 
 # Alpine GPUI and Alpine Studio
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `c1ab41bb6d1672e57ad32b8831d423c244187604`. The repository mdBook is canonical.
+> `e3aa3c1afcf436b2a68e59431099ee010214c078`. The repository mdBook is canonical.
 
 Alpine GPUI is an Apple-first, correctness-gated GPU UI framework. Alpine
 Studio is its local-only editor proving ground: a fast solo developer tool with
@@ -21,7 +21,7 @@ development, or marketplace.
 - [Comparator qualification](Comparator-Qualification)
 - [Documentation policy](Documentation-Policy)
 
-Canonical source: [Alpine Studio high-fidelity use case](https://github.com/dbuddha/alpine-gpui/blob/c1ab41bb6d1672e57ad32b8831d423c244187604/docs/use-cases/alpine-studio-highfidelity.md)
+Canonical source: [Alpine Studio high-fidelity use case](https://github.com/dbuddha/alpine-gpui/blob/e3aa3c1afcf436b2a68e59431099ee010214c078/docs/use-cases/alpine-studio-highfidelity.md)
 
 ---
 Canonical path: `docs/use-cases/alpine-studio-highfidelity.md`  

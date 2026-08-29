@@ -1,9 +1,9 @@
-<!-- Generated from docs/project/daily-driver-path.md at c1ab41bb6d1672e57ad32b8831d423c244187604. Do not edit the Wiki directly. -->
+<!-- Generated from docs/project/daily-driver-path.md at e3aa3c1afcf436b2a68e59431099ee010214c078. Do not edit the Wiki directly. -->
 
 # Alpine Studio execution map
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `c1ab41bb6d1672e57ad32b8831d423c244187604`. The repository mdBook is canonical.
+> `e3aa3c1afcf436b2a68e59431099ee010214c078`. The repository mdBook is canonical.
 
 Alpine Studio is a local-only, Apple Silicon editor proving Alpine's own Direct
 Metal UI framework. Private daily-driver readiness means safe and smooth
@@ -31,8 +31,8 @@ The current execution sequence is retrieved from:
 - [GitHub Milestones](https://github.com/dbuddha/alpine-gpui/milestones) for live
   outcome cohorts.
 - [Typing latency #304](https://github.com/dbuddha/alpine-gpui/issues/304) and
-  [capture #314](https://github.com/dbuddha/alpine-gpui/issues/314) for the first
-  measured product blocker.
+  [physical experiment #331](https://github.com/dbuddha/alpine-gpui/issues/331)
+  for the first measured product blocker.
 - [Input and accessibility #37](https://github.com/dbuddha/alpine-gpui/issues/37),
   [language intelligence #34](https://github.com/dbuddha/alpine-gpui/issues/34),
   and [settings #36](https://github.com/dbuddha/alpine-gpui/issues/36) for the
@@ -49,7 +49,7 @@ equivalent E4 evidence exists.
 - [Implementation lineage](Research-Lineage)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [private daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/c1ab41bb6d1672e57ad32b8831d423c244187604/docs/project/daily-driver-path.md)
+Canonical source: [private daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/e3aa3c1afcf436b2a68e59431099ee010214c078/docs/project/daily-driver-path.md)
 
 ---
 Canonical path: `docs/project/daily-driver-path.md`  
