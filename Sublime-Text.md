@@ -1,9 +1,9 @@
-<!-- Generated from docs/case-studies/sublime-editor.md at eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8. Do not edit the Wiki directly. -->
+<!-- Generated from docs/case-studies/sublime-editor.md at 665beaa69adb80c6bf34de911aefa6e874813ae1. Do not edit the Wiki directly. -->
 
 # Sublime Text findings
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8`. The repository mdBook is canonical.
+> `665beaa69adb80c6bf34de911aefa6e874813ae1`. The repository mdBook is canonical.
 
 Alpine adopts only publicly supportable lessons: a purpose-built UI stack, GPU
 batching, asynchronous saving, low-priority indexing, incremental index work,
@@ -14,7 +14,7 @@ Sublime Text is proprietary. Private text, cache, and scheduling internals are
 not treated as facts. Product measurements describe externally observed
 behavior and never infer hidden implementation.
 
-Canonical source: [Sublime Text case study](https://github.com/dbuddha/alpine-gpui/blob/eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8/docs/case-studies/sublime-editor.md)
+Canonical source: [Sublime Text case study](https://github.com/dbuddha/alpine-gpui/blob/665beaa69adb80c6bf34de911aefa6e874813ae1/docs/case-studies/sublime-editor.md)
 
 ---
 Canonical path: `docs/case-studies/sublime-editor.md`  
