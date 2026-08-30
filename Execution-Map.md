@@ -1,9 +1,9 @@
-<!-- Generated from docs/project/daily-driver-path.md at e3aa3c1afcf436b2a68e59431099ee010214c078. Do not edit the Wiki directly. -->
+<!-- Generated from docs/project/daily-driver-path.md at eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8. Do not edit the Wiki directly. -->
 
 # Alpine Studio execution map
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `e3aa3c1afcf436b2a68e59431099ee010214c078`. The repository mdBook is canonical.
+> `eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8`. The repository mdBook is canonical.
 
 Alpine Studio is a local-only, Apple Silicon editor proving Alpine's own Direct
 Metal UI framework. Private daily-driver readiness means safe and smooth
@@ -47,9 +47,10 @@ renderer superiority. Comparative claims remain blocked until semantically
 equivalent E4 evidence exists.
 
 - [Implementation lineage](Research-Lineage)
+- [Rendering doctrine](Rendering-Doctrine)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [private daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/e3aa3c1afcf436b2a68e59431099ee010214c078/docs/project/daily-driver-path.md)
+Canonical source: [private daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8/docs/project/daily-driver-path.md)
 
 ---
 Canonical path: `docs/project/daily-driver-path.md`  

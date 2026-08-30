@@ -1,9 +1,9 @@
-<!-- Generated from docs/case-studies/zed-editor.md at e3aa3c1afcf436b2a68e59431099ee010214c078. Do not edit the Wiki directly. -->
+<!-- Generated from docs/case-studies/zed-editor.md at eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8. Do not edit the Wiki directly. -->
 
 # Zed and GPUI findings
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `e3aa3c1afcf436b2a68e59431099ee010214c078`. The repository mdBook is canonical.
+> `eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8`. The repository mdBook is canonical.
 
 Alpine retains Zed's useful patterns: demand-driven invalidation, explicit
 layout/prepaint/paint phases, visible-range work, current and previous frame
@@ -14,7 +14,7 @@ Alpine deliberately excludes collaboration clocks and histories, multiplayer,
 cloud services, hosted AI, telemetry, remote development, and extension-host
 weight. GPUI compatibility is not an Alpine product architecture goal.
 
-Canonical source: [Zed editor case study](https://github.com/dbuddha/alpine-gpui/blob/e3aa3c1afcf436b2a68e59431099ee010214c078/docs/case-studies/zed-editor.md)
+Canonical source: [Zed editor case study](https://github.com/dbuddha/alpine-gpui/blob/eb2f627fcecbaa3c5ef0f6b14977969f3a0048e8/docs/case-studies/zed-editor.md)
 
 ---
 Canonical path: `docs/case-studies/zed-editor.md`  
