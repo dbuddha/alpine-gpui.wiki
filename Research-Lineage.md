@@ -1,9 +1,9 @@
-<!-- Generated from docs/research/alpine-lineage/index.md at ca3b619dcdc68b230f28c9c328abfb69df4aea64. Do not edit the Wiki directly. -->
+<!-- Generated from docs/research/alpine-lineage/index.md at fa848eba81498f2c6b747c648b2fa1705afde216. Do not edit the Wiki directly. -->
 
 # Implementation lineage and evidence
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `ca3b619dcdc68b230f28c9c328abfb69df4aea64`. The repository mdBook is canonical.
+> `fa848eba81498f2c6b747c648b2fa1705afde216`. The repository mdBook is canonical.
 
 Alpine is an independent narrow implementation informed by selected GPUI and
 Zed patterns. It does not ship GPUI, WGPU, or Zed application code.
@@ -29,7 +29,7 @@ E4 comparison remain open through #470, #471, and #472.
 - [Execution map](Execution-Map)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [implementation lineage package](https://github.com/dbuddha/alpine-gpui/blob/ca3b619dcdc68b230f28c9c328abfb69df4aea64/docs/research/alpine-lineage/index.md)
+Canonical source: [implementation lineage package](https://github.com/dbuddha/alpine-gpui/blob/fa848eba81498f2c6b747c648b2fa1705afde216/docs/research/alpine-lineage/index.md)
 
 ---
 Canonical path: `docs/research/alpine-lineage/index.md`  

@@ -1,9 +1,9 @@
-<!-- Generated from docs/case-studies/wgpu.md at ca3b619dcdc68b230f28c9c328abfb69df4aea64. Do not edit the Wiki directly. -->
+<!-- Generated from docs/case-studies/wgpu.md at fa848eba81498f2c6b747c648b2fa1705afde216. Do not edit the Wiki directly. -->
 
 # WGPU role and boundary
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `ca3b619dcdc68b230f28c9c328abfb69df4aea64`. The repository mdBook is canonical.
+> `fa848eba81498f2c6b747c648b2fa1705afde216`. The repository mdBook is canonical.
 
 The prior four-bullet summary has been replaced by a revision-pinned research
 package. The reviewed source identity is
@@ -32,7 +32,7 @@ dependency review, semantic parity, lifecycle evidence, and measured startup,
 latency, binary-size, memory, and adaptation overhead. Research inclusion alone
 does not authorize architecture or dependency changes.
 
-Canonical sources: [WGPU case study](https://github.com/dbuddha/alpine-gpui/blob/ca3b619dcdc68b230f28c9c328abfb69df4aea64/docs/case-studies/wgpu.md) and [deep research package](https://github.com/dbuddha/alpine-gpui/blob/ca3b619dcdc68b230f28c9c328abfb69df4aea64/docs/research/wgpu/index.md)
+Canonical sources: [WGPU case study](https://github.com/dbuddha/alpine-gpui/blob/fa848eba81498f2c6b747c648b2fa1705afde216/docs/case-studies/wgpu.md) and [deep research package](https://github.com/dbuddha/alpine-gpui/blob/fa848eba81498f2c6b747c648b2fa1705afde216/docs/research/wgpu/index.md)
 
 ---
 Canonical path: `docs/case-studies/wgpu.md`  

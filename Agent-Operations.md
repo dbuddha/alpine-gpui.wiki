@@ -1,9 +1,9 @@
-<!-- Generated from docs/operations/github-agent-skills.md at ca3b619dcdc68b230f28c9c328abfb69df4aea64. Do not edit the Wiki directly. -->
+<!-- Generated from docs/operations/github-agent-skills.md at fa848eba81498f2c6b747c648b2fa1705afde216. Do not edit the Wiki directly. -->
 
 # GitHub agent operations
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `ca3b619dcdc68b230f28c9c328abfb69df4aea64`. The repository mdBook is canonical.
+> `fa848eba81498f2c6b747c648b2fa1705afde216`. The repository mdBook is canonical.
 
 Alpine owns three bounded skills for evidence-first project operation,
 documentation architecture, and deep research. They preserve the authority of
@@ -19,7 +19,7 @@ blocked-by edges own their corresponding facts. Project #1 custom fields own
 Delivery Gate, Evidence Level, Workload, and Acceptance Gate. Repository
 documentation owns stable policy, and this Wiki remains a retrieval projection.
 
-Canonical source: [GitHub agent operations](https://github.com/dbuddha/alpine-gpui/blob/ca3b619dcdc68b230f28c9c328abfb69df4aea64/docs/operations/github-agent-skills.md)
+Canonical source: [GitHub agent operations](https://github.com/dbuddha/alpine-gpui/blob/fa848eba81498f2c6b747c648b2fa1705afde216/docs/operations/github-agent-skills.md)
 
 ---
 Canonical path: `docs/operations/github-agent-skills.md`  
