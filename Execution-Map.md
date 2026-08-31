@@ -1,9 +1,9 @@
-<!-- Generated from docs/project/daily-driver-path.md at 665beaa69adb80c6bf34de911aefa6e874813ae1. Do not edit the Wiki directly. -->
+<!-- Generated from docs/project/daily-driver-path.md at 667d5b47d8f391409c1a8e522de10494a77b37dd. Do not edit the Wiki directly. -->
 
 # Alpine Studio execution map
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `665beaa69adb80c6bf34de911aefa6e874813ae1`. The repository mdBook is canonical.
+> `667d5b47d8f391409c1a8e522de10494a77b37dd`. The repository mdBook is canonical.
 
 Alpine Studio is a local-only, Apple Silicon editor proving Alpine's own Direct
 Metal UI framework. Private daily-driver readiness means safe and smooth
@@ -37,14 +37,17 @@ The current execution sequence is retrieved from:
   [language intelligence #34](https://github.com/dbuddha/alpine-gpui/issues/34),
   and [settings #36](https://github.com/dbuddha/alpine-gpui/issues/36) for the
   remaining accepted behavior families.
-- Completed E3 [renderer task #61](https://github.com/dbuddha/alpine-gpui/issues/61),
-  [atlas lifecycle and recovery #353](https://github.com/dbuddha/alpine-gpui/issues/353),
-  [renderer E4 Requirement #53](https://github.com/dbuddha/alpine-gpui/issues/53),
-  and [dominance policy #38](https://github.com/dbuddha/alpine-gpui/issues/38)
-  for the separate GPUI evidence path.
+- Completed E3 [renderer task #61](https://github.com/dbuddha/alpine-gpui/issues/61)
+  and [atlas lifecycle #353](https://github.com/dbuddha/alpine-gpui/issues/353),
+  followed by open timing [#470](https://github.com/dbuddha/alpine-gpui/issues/470),
+  residency [#471](https://github.com/dbuddha/alpine-gpui/issues/471), and E4
+  [#472](https://github.com/dbuddha/alpine-gpui/issues/472) leaves under
+  [Requirement #53](https://github.com/dbuddha/alpine-gpui/issues/53) for the
+  separate GPUI evidence path.
 - [Dogfood task #224](https://github.com/dbuddha/alpine-gpui/issues/224) and
-  [capture through acceptance #238 through #242](https://github.com/dbuddha/alpine-gpui/issues/238)
-  for private daily-driver and residency qualification.
+  completed capture [#238](https://github.com/dbuddha/alpine-gpui/issues/238),
+  followed by sustained dogfood through acceptance
+  [#239 through #242](https://github.com/dbuddha/alpine-gpui/issues/239).
 
 Issue timelines and Project fields own live state. This page does not copy issue
 counts, readiness percentages, due dates, or Project status. M5 does not require
@@ -55,7 +58,7 @@ equivalent E4 evidence exists.
 - [Rendering doctrine](Rendering-Doctrine)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [private daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/665beaa69adb80c6bf34de911aefa6e874813ae1/docs/project/daily-driver-path.md)
+Canonical source: [private daily-driver path](https://github.com/dbuddha/alpine-gpui/blob/667d5b47d8f391409c1a8e522de10494a77b37dd/docs/project/daily-driver-path.md)
 
 ---
 Canonical path: `docs/project/daily-driver-path.md`  

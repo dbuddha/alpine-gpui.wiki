@@ -1,4 +1,4 @@
-<!-- Generated from docs/SUMMARY.md at 665beaa69adb80c6bf34de911aefa6e874813ae1. Do not edit the Wiki directly. -->
+<!-- Generated from docs/SUMMARY.md at 667d5b47d8f391409c1a8e522de10494a77b37dd. Do not edit the Wiki directly. -->
 
 **Alpine documentation**
 
@@ -13,7 +13,7 @@
 - [Comparator qualification](Comparator-Qualification)
 - [Documentation policy](Documentation-Policy)
 
-Synchronized from `665beaa69adb80c6bf34de911aefa6e874813ae1`.
+Synchronized from `667d5b47d8f391409c1a8e522de10494a77b37dd`.
 
 ---
 Canonical path: `docs/SUMMARY.md`  

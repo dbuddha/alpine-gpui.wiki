@@ -1,9 +1,9 @@
-<!-- Generated from docs/concepts/editor-rendering-doctrine.md at 665beaa69adb80c6bf34de911aefa6e874813ae1. Do not edit the Wiki directly. -->
+<!-- Generated from docs/concepts/editor-rendering-doctrine.md at 667d5b47d8f391409c1a8e522de10494a77b37dd. Do not edit the Wiki directly. -->
 
 # Alpine editor rendering doctrine
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `665beaa69adb80c6bf34de911aefa6e874813ae1`. The repository mdBook is canonical.
+> `667d5b47d8f391409c1a8e522de10494a77b37dd`. The repository mdBook is canonical.
 
 Alpine Studio is a full graphical native editor with terminal-like
 implementation discipline, not a terminal emulator or fixed-cell TUI. Its v1
@@ -22,10 +22,12 @@ Performance follows evidence, not visual style. The critical gates are:
   [physical capture #331](https://github.com/dbuddha/alpine-gpui/issues/331).
 - [Accessibility #253](https://github.com/dbuddha/alpine-gpui/issues/253) and
   [physical AX harness #273](https://github.com/dbuddha/alpine-gpui/issues/273).
-- [Dogfood capture #238](https://github.com/dbuddha/alpine-gpui/issues/238)
-  through [M5 acceptance #242](https://github.com/dbuddha/alpine-gpui/issues/242).
-- [Realistic renderer traces #353](https://github.com/dbuddha/alpine-gpui/issues/353)
-  and [E4 qualification #53](https://github.com/dbuddha/alpine-gpui/issues/53).
+- Completed [dogfood capture #238](https://github.com/dbuddha/alpine-gpui/issues/238),
+  followed by sustained sessions #239 through
+  [M5 acceptance #242](https://github.com/dbuddha/alpine-gpui/issues/242).
+- Completed [realistic renderer traces #353](https://github.com/dbuddha/alpine-gpui/issues/353),
+  followed by timing #470, residency #471, and independent-window #472 under
+  [E4 Requirement #53](https://github.com/dbuddha/alpine-gpui/issues/53).
 
 The doctrine rejects browser layout, continuous game loops, render graphs, ECS,
 3D asset pipelines, generalized component infrastructure, and universal
@@ -35,7 +37,7 @@ performance claims without equivalent physical evidence.
 - [Implementation lineage](Research-Lineage)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [editor rendering doctrine](https://github.com/dbuddha/alpine-gpui/blob/665beaa69adb80c6bf34de911aefa6e874813ae1/docs/concepts/editor-rendering-doctrine.md)
+Canonical source: [editor rendering doctrine](https://github.com/dbuddha/alpine-gpui/blob/667d5b47d8f391409c1a8e522de10494a77b37dd/docs/concepts/editor-rendering-doctrine.md)
 
 ---
 Canonical path: `docs/concepts/editor-rendering-doctrine.md`  

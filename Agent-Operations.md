@@ -1,9 +1,9 @@
-<!-- Generated from docs/operations/github-agent-skills.md at 665beaa69adb80c6bf34de911aefa6e874813ae1. Do not edit the Wiki directly. -->
+<!-- Generated from docs/operations/github-agent-skills.md at 667d5b47d8f391409c1a8e522de10494a77b37dd. Do not edit the Wiki directly. -->
 
 # GitHub agent operations
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `665beaa69adb80c6bf34de911aefa6e874813ae1`. The repository mdBook is canonical.
+> `667d5b47d8f391409c1a8e522de10494a77b37dd`. The repository mdBook is canonical.
 
 Alpine owns three bounded skills for evidence-first project operation,
 documentation architecture, and deep research. They preserve the authority of
@@ -14,7 +14,7 @@ Pull requests use one pre-creation metadata check for the repository template,
 Conventional Commit title, issue chain, release label, base, and source head.
 Later metadata changes supersede but never erase earlier check suites.
 
-Canonical source: [GitHub agent operations](https://github.com/dbuddha/alpine-gpui/blob/665beaa69adb80c6bf34de911aefa6e874813ae1/docs/operations/github-agent-skills.md)
+Canonical source: [GitHub agent operations](https://github.com/dbuddha/alpine-gpui/blob/667d5b47d8f391409c1a8e522de10494a77b37dd/docs/operations/github-agent-skills.md)
 
 ---
 Canonical path: `docs/operations/github-agent-skills.md`  

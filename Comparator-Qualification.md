@@ -1,9 +1,9 @@
-<!-- Generated from docs/quality/comparator-protocol.md at 665beaa69adb80c6bf34de911aefa6e874813ae1. Do not edit the Wiki directly. -->
+<!-- Generated from docs/quality/comparator-protocol.md at 667d5b47d8f391409c1a8e522de10494a77b37dd. Do not edit the Wiki directly. -->
 
 # Comparator and qualification protocol
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `665beaa69adb80c6bf34de911aefa6e874813ae1`. The repository mdBook is canonical.
+> `667d5b47d8f391409c1a8e522de10494a77b37dd`. The repository mdBook is canonical.
 
 Alpine reports renderer-only, adaptation-only, framework, normalized-product,
 and stock-product measurements separately. Every claim pins code, workload,
@@ -20,9 +20,9 @@ Its sealed stage, resource, process-memory, accessibility, lifecycle, and
 shutdown records make no performance claim. Synthetic fixtures prove only the
 schema; automatic Studio emission and physical baselines remain tracked work.
 
-[Canonical Studio dogfood capture protocol](https://github.com/dbuddha/alpine-gpui/blob/665beaa69adb80c6bf34de911aefa6e874813ae1/docs/quality/studio-dogfood-capture.md)
+[Canonical Studio dogfood capture protocol](https://github.com/dbuddha/alpine-gpui/blob/667d5b47d8f391409c1a8e522de10494a77b37dd/docs/quality/studio-dogfood-capture.md)
 
-Canonical source: [comparator protocol](https://github.com/dbuddha/alpine-gpui/blob/665beaa69adb80c6bf34de911aefa6e874813ae1/docs/quality/comparator-protocol.md)
+Canonical source: [comparator protocol](https://github.com/dbuddha/alpine-gpui/blob/667d5b47d8f391409c1a8e522de10494a77b37dd/docs/quality/comparator-protocol.md)
 
 ---
 Canonical path: `docs/quality/comparator-protocol.md`  
