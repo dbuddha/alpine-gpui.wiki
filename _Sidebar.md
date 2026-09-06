@@ -1,4 +1,4 @@
-<!-- Generated from docs/SUMMARY.md at fa848eba81498f2c6b747c648b2fa1705afde216. Do not edit the Wiki directly. -->
+<!-- Generated from docs/SUMMARY.md at 48cbdea092ccf06567206b0452c5f074ae6eb0ed. Do not edit the Wiki directly. -->
 
 **Alpine documentation**
 
@@ -12,8 +12,10 @@
 - [WGPU](WGPU)
 - [Comparator qualification](Comparator-Qualification)
 - [Documentation policy](Documentation-Policy)
+- [Agent operations](Agent-Operations)
+- [Engineering skills](Engineering-Skills)
 
-Synchronized from `fa848eba81498f2c6b747c648b2fa1705afde216`.
+Synchronized from `48cbdea092ccf06567206b0452c5f074ae6eb0ed`.
 
 ---
 Canonical path: `docs/SUMMARY.md`  
