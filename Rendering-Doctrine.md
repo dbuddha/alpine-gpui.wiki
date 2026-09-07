@@ -1,9 +1,9 @@
-<!-- Generated from docs/concepts/editor-rendering-doctrine.md at 48cbdea092ccf06567206b0452c5f074ae6eb0ed. Do not edit the Wiki directly. -->
+<!-- Generated from docs/concepts/editor-rendering-doctrine.md at 93df44bce2a1d957616cdcb0935e98d04f7e2041. Do not edit the Wiki directly. -->
 
 # Alpine editor rendering doctrine
 
 > Retrieval mirror synchronized from Alpine `main` revision
-> `48cbdea092ccf06567206b0452c5f074ae6eb0ed`. The repository mdBook is canonical.
+> `93df44bce2a1d957616cdcb0935e98d04f7e2041`. The repository mdBook is canonical.
 
 Alpine Studio is a full graphical native editor with terminal-like
 implementation discipline, not a terminal emulator or fixed-cell TUI. Its v1
@@ -37,7 +37,7 @@ performance claims without equivalent physical evidence.
 - [Implementation lineage](Research-Lineage)
 - [Comparator qualification](Comparator-Qualification)
 
-Canonical source: [editor rendering doctrine](https://github.com/dbuddha/alpine-gpui/blob/48cbdea092ccf06567206b0452c5f074ae6eb0ed/docs/concepts/editor-rendering-doctrine.md)
+Canonical source: [editor rendering doctrine](https://github.com/dbuddha/alpine-gpui/blob/93df44bce2a1d957616cdcb0935e98d04f7e2041/docs/concepts/editor-rendering-doctrine.md)
 
 ---
 Canonical path: `docs/concepts/editor-rendering-doctrine.md`  

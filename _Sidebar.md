@@ -1,4 +1,4 @@
-<!-- Generated from docs/SUMMARY.md at 48cbdea092ccf06567206b0452c5f074ae6eb0ed. Do not edit the Wiki directly. -->
+<!-- Generated from docs/SUMMARY.md at 93df44bce2a1d957616cdcb0935e98d04f7e2041. Do not edit the Wiki directly. -->
 
 **Alpine documentation**
 
@@ -15,7 +15,7 @@
 - [Agent operations](Agent-Operations)
 - [Engineering skills](Engineering-Skills)
 
-Synchronized from `48cbdea092ccf06567206b0452c5f074ae6eb0ed`.
+Synchronized from `93df44bce2a1d957616cdcb0935e98d04f7e2041`.
 
 ---
 Canonical path: `docs/SUMMARY.md`  
